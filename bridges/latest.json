@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-29T10:55:57Z",
+  "fetched_at": "2026-12-30T10:42:45Z",
   "source": "https://bridges.torproject.org/moat/circumvention/defaults",
   "counts": {
     "obfs4": 3
@@ -7,8 +7,8 @@
   "bridges": {
     "obfs4": [
       "obfs4 209.148.46.65:443 74FAD13168806246602538555B5521A0383A1875 cert=ssH+9rP8dG2NLDN2XuFw63hIO/9MNNinLmxQDpVa+7kTOa9/m+tGWT1SmSYpQ9uTBGa6Hw iat-mode=0",
-      "obfs4 185.195.236.2:25578 8213931AE1953215A6E4C587F54897F26112CA61 cert=aM8F4MmTbhSyPFLQFXyn7VtZZa/C9Mg4gpd+wjWIDyAV50v+snleOsXOIUdStAvNCkWFRw iat-mode=0",
-      "obfs4 168.107.89.98:9002 0F5242D61AFBE69D2A77CCDF0FF203ECECFB39CD cert=d/zwXg4pXsmKtLvCd2Nryr4Zz39h54XyaBiXt4ROIbpgGv3CMcNuPAeg5xX1WRDXmyszag iat-mode=0"
+      "obfs4 217.160.248.45:4432 EA7254DC81B7FB0ADA2D4FF552A8D3E8B670D78C cert=QGP5G83LC7e5m4TQB3vCW0WDI84VJJm4zdz2ohkoOkMf6RBqS77fzGNyCJjSI6kusg4OLA iat-mode=0",
+      "obfs4 218.102.233.229:12421 69CE4F1D2BCA3A54078B28A83ECC83DCB07BD1DF cert=N/GH2JYOHAOaqekFqzDLfMxrbdRjVqRWYd4Lz7tbvzyIUqbAP0bK7Qj46hCPZeamORu4Fg iat-mode=0"
     ]
   }
 }
